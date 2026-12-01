@@ -10,7 +10,7 @@ const ARTICLE_URL =
 export const metadata: Metadata = {
   title: "My TV taste graph | Sama El Tahawy",
   description:
-    "About 100 shows I've watched, connected by theme, creator and network.",
+    "About 100 shows and 400 movies I've watched, connected by theme, creator and director.",
 };
 
 export default function TasteGraphPage() {
@@ -24,9 +24,9 @@ export default function TasteGraphPage() {
               My TV taste graph
             </h1>
             <p className="text-(--color-text-secondary) text-base md:text-lg leading-relaxed max-w-xl">
-              About 100 shows I&apos;ve watched, connected by theme, creator and
-              network. The ratings and connections are real, and the show names
-              are placeholders.
+              About 100 shows and 400 movies I&apos;ve watched, connected by
+              theme, creator and director. The ratings and connections are real,
+              and the titles are placeholders.
             </p>
           </div>
 

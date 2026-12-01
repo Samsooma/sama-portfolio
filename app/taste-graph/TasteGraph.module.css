@@ -64,6 +64,15 @@
   margin-right: 6px;
 }
 
+.diamond {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 7px;
+  transform: rotate(45deg);
+  vertical-align: 0;
+}
+
 .graph {
   width: 100%;
   background: var(--panel);
